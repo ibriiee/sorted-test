@@ -1,0 +1,19 @@
+# sorted.
+
+> sorted. is a new event management agency based around five workstreams: Think, Create, Build, Deliver and Learn. Dubai first, with a UAE and GCC focus.
+
+sorted. has no completed company projects yet. Founder Ibrahim Naeem has 12+ years in UAE live events. Track-record entries describe individual experience before sorted.; they are not sorted. contracts or clients.
+
+The brief-to-plan tool produces a first-pass draft for human review. It does not confirm prices, venue availability, permits or delivery guarantees.
+
+[[TODO: replace https://example.com with the confirmed domain before launch]]
+
+## Pages
+
+- [Home](https://example.com/): Agency introduction.
+- [What we do](https://example.com/what-we-do): Think, Create, Build, Deliver and Learn.
+- [How we work](https://example.com/how-we-work): Planning and delivery process.
+- [Track record](https://example.com/track-record): Individual experience, with roles and engaging organisations.
+- [About](https://example.com/about): Founder and agency background.
+- [Start a brief](https://example.com/start-a-brief): Submit an event brief.
+- [Brief to plan](https://example.com/brief-to-plan): Generate a provisional plan for review.
